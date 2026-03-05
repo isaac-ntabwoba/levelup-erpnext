@@ -196,8 +196,8 @@
    "type": "Link"
   }
  ],
- "modified": "2024-01-18 22:11:51.474477",
- "modified_by": "Administrator",
+ "modified": "2026-01-28 02:26:29.084461",
+ "modified_by": "admin@bpartners.rw",
  "module": "Accounts",
  "name": "Receivables",
  "number_cards": [],
@@ -247,6 +247,7 @@
    "doc_view": "",
    "label": "Accounts Receivable",
    "link_to": "Accounts Receivable",
+   "report_ref_doctype": "Sales Invoice",
    "type": "Report"
   }
  ],
